@@ -1,0 +1,22 @@
+/* Write your CSS here */
+.li2 {
+  width: 200px;
+  height: 220px;
+  background-color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  border-radius: 10px;
+  margin: 10px;
+  padding: 10px;
+}
+.logo2 {
+  margin-top: 30px;
+  width: 90px;
+  height: 90px;
+}
+.p1{
+  font-size: 30px;
+  font-weight: bold;
+}
